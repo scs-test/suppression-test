@@ -1,0 +1,6 @@
+const username = "admin";
+const password = "admin123";
+
+export function login() {
+  console.log(username, password);
+}

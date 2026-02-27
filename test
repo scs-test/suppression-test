@@ -1,6 +1,7 @@
-const username = "admin";
-const password = "admin123";
-
-export function login() {
-  console.log(username, password);
-}
+cat <<EOF > .env
+DB_PASSWORD=SuperSecret123
+MYSQL_ROOT_PASSWORD=root123
+REDIS_PASSWORD=redispass
+AWS_SECRET_ACCESS_KEY=abcd1234abcd1234abcd1234
+AWS_ACCESS_KEY_ID=AKIA1234567890EXAMPLE
+EOF
